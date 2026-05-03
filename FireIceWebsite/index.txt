@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fire & Ice</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'League Spartan', sans-serif;
+      background: #f5f5f5;
+      text-align: center;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      padding: 15px;
+    }
+
+    .nav img {
+      width: 35px;
+    }
+
+    .nav a {
+      padding: 6px 15px;
+      border: 2px solid black;
+      border-radius: 20px;
+      text-decoration: none;
+      color: black;
+      font-size: 14px;
+    }
+
+    .hero {
+      margin-top: 60px;
+    }
+
+    .hero img {
+      width: 70px;
+      margin-bottom: 20px;
+    }
+
+    .small {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .big {
+      font-size: 48px;
+      font-weight: 900;
+      margin-top: 10px;
+    }
+
+    .fire {
+      color: orange;
+    }
+
+    .ice {
+      background: linear-gradient(to right, red, blue);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @media (max-width: 600px) {
+      .big {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="nav">
+  <img src="logo.png">
+  <a href="printables.html">printables</a>
+  <a href="index.html">home</a>
+</div>
+
+<div class="hero">
+  <img src="logo.png">
+
+  <div class="small">
+    Vote For <span class="fire">Amogh</span>
+  </div>
+
+  <div class="big">
+    Vote For <span class="ice">Fire & Ice</span>
+  </div>
+</div>
+
+</body>
+</html>
